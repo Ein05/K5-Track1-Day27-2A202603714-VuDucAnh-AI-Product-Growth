@@ -112,8 +112,8 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
+- Đèn bật trước: L1 · giữ chân tuần kế tiếp đang XÁM vì chưa có sự kiện đúng thẻ và mốc đo, còn proxy W1 của đợt quảng cáo mới là 49%, thấp hơn đợt 1 là 9 điểm phần trăm.
+- Luật chạy đầu tiên: Luật 3 là ưu tiên xác minh vì kịch bản 9.000 × 2.500 / 610 ≈ 36.885,25đ AI free/paid vượt trần 1.000đ, nhưng hiện chưa luật nào đủ dữ liệu và cửa sổ để kích hoạt.
+- Tôi sẽ KHÔNG: Không tăng quảng cáo kéo thêm người dùng miễn phí hay nâng hạn mức 3 cuộc họp/tháng để che gánh chi phí; số kịch bản không được ghi thành số đã đo.
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+Hồ sơ đối soát và giả định: [số tháng đầu, kịch bản và cổng](ngay-27/evidence/keeply-audit.md), [hợp đồng đo](ngay-27/evidence/measurement-contract.md). Bài dùng số giả lập của đề; AI log khai rõ mức hỗ trợ và giới hạn chưa có deck LMS.
